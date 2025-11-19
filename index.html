@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>심리학 기반 환경 문제 해결 웹페이지</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Pretendard", sans-serif;
+      background: linear-gradient(120deg, #f9e7e7, #e7f3f9, #f9f5e7);
+      background-size: 300% 300%;
+      animation: gradientMove 10s ease infinite;
+      color: #333;
+    }@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+header, section {
+  width: 100vw;
+  min-height: 100vh;
+  padding: 80px 10%;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+header p {
+  font-size: 1.2rem;
+  line-height: 1.7;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.content-box {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 0;
+  background: rgba(255,255,255,0.5);
+  font-size: 0.9rem;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>심리학으로 보는 생태·환경 문제 해결</h1>
+    <p>환경 문제는 단순한 과학적 문제가 아니라 인간의 행동, 인식, 감정과 깊이 연결된 심리적 문제이기도 합니다.<br>
+    인문·심리 관점에서 생태 위기의 핵심 문제와 해결 아이디어를 제시합니다.</p>
+  </header>  <section>
+    <div class="section-title">1. 문제의식: 왜 심리학적 접근이 필요한가?</div>
+    <div class="content-box">
+      ● 기후변화는 멀리 느껴지는 심리적 거리감(Psychological Distance) 때문에 개인 행동 변화를 끌어내기 어렵다.<br>
+      ● 환경 문제는 죄책감, 무기력감(Eco-anxiety)을 유발해 오히려 참여를 낮추기도 한다.<br>
+      ● 인간은 집단 규범(Social Norms)에 크게 영향을 받기 때문에, 사회적 인식 변화가 핵심이다.<br>
+      ● 따라서 "사람의 마음을 움직이는 접근"이 생태 해결의 필수 요소가 된다.
+    </div>
+  </section>  <section>
+    <div class="section-title">2. 핵심 아이디어: 심리 기반 참여형 환경 행동 플랫폼</div>
+    <div class="content-box">
+      ✔ **행동과학 기반 인터페이스**: 작은 목표 설정, 즉각적 피드백 제공으로 참여 지속.<br>
+      ✔ **감정 관리 기능**: 기후 불안 완화 콘텐츠(마음챙김, 감정 일기).<br>
+      ✔ **사회적 규범 강화**: 다른 사용자들의 친환경 행동을 시각화해 행동 전염을 유도.<br>
+      ✔ **스토리 기반 환경 교육**: 심리적으로 몰입 가능한 이야기로 환경 감수성 강화.<br>
+      ✔ **환경 습관 기록 페이지**: 스스로 변화 과정을 확인하며 자기효능감 증가.
+    </div>
+  </section>  <section>
+    <div class="section-title">3. 데모 웹앱 섹션</div>
+    <div class="content-box" id="demoBox">
+      아래 버튼을 눌러 오늘의 친환경 실천을 기록하세요!<br><br>
+      <button onclick="addAction()" style="padding:10px 20px; border:none; border-radius:10px; background:#d0e8ff; cursor:pointer;">오늘의 실천 기록하기</button>
+      <ul id="actionList"></ul>
+    </div>
+  </section>  <footer>
+    © 2025 Eco-Psychology Web Project
+  </footer>  <script>
+    let count = 0;
+    function addAction() {
+      count++;
+      const list = document.getElementById("actionList");
+      const li = document.createElement("li");
+      li.textContent = `${count}번째 실천: 작은 행동이 지구를 바꿉니다!`;
+      list.appendChild(li);
+    }
+  </script></body>
+</html>
